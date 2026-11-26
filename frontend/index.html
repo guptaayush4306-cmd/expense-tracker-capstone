@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">DEVOPS CAPSTONE</p>
+      <h1>Expense Tracker</h1>
+      <p>Keep track of your everyday spending.</p>
+    </header>
+
+    <section class="card">
+      <h2>Add an expense</h2>
+
+      <form id="expense-form">
+        <label for="title">Description</label>
+        <input id="title" type="text" maxlength="100"
+               placeholder="Lunch" required>
+
+        <label for="amount">Amount (₹)</label>
+        <input id="amount" type="number" min="0.01"
+               max="99999999.99" step="0.01"
+               placeholder="150.00" required>
+
+        <label for="category">Category</label>
+        <select id="category">
+          <option>Food</option>
+          <option>Travel</option>
+          <option>Shopping</option>
+          <option>Bills</option>
+          <option>Other</option>
+        </select>
+
+        <button id="save-button" type="submit">Add expense</button>
+      </form>
+    </section>
+
+    <p id="message" role="status" aria-live="polite"></p>
+
+    <section class="card">
+      <div class="summary">
+        <h2>Your expenses</h2>
+        <strong id="total">₹0.00</strong>
+      </div>
+
+      <button id="refresh-button" type="button">Refresh list</button>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Description</th>
+              <th>Category</th>
+              <th>Amount</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="expense-list"></tbody>
+        </table>
+      </div>
+
+      <p id="empty-state" hidden>No expenses yet. Add your first one!</p>
+    </section>
+  </main>
+</body>
+</html>

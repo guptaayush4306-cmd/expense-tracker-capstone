@@ -1,0 +1,23 @@
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local development files
+.vscode/
+.idea/
+*.log
+
+# Editor temporary files
+*.swp
+*.swo
+*~
