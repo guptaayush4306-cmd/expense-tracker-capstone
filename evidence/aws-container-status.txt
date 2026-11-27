@@ -1,0 +1,4 @@
+NAME                                  IMAGE                                                                     COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+expense-tracker-capstone-backend-1    sha256:b538c248611a9292407dab213efdadbff3ae51fa2a8ff2185e09f2d60907de80   "uvicorn main:app --…"   backend    28 minutes ago   Up 18 seconds (healthy)   127.0.0.1:8000->8000/tcp
+expense-tracker-capstone-db-1         sha256:32df8ba227a34f696f61150f6d4905452da738992228182778d5c97baf59026c   "docker-entrypoint.s…"   db         28 minutes ago   Up 18 seconds (healthy)   5432/tcp
+expense-tracker-capstone-frontend-1   expense-tracker-capstone-frontend                                         "/docker-entrypoint.…"   frontend   12 minutes ago   Up 18 seconds (healthy)   0.0.0.0:80->80/tcp, [::]:80->80/tcp

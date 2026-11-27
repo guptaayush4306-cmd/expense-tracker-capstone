@@ -153,3 +153,11 @@ A volume provides persistence; it is not a database backup.
 Local container deployment and persistence testing are complete.
 AWS EC2 deployment, public-access verification, and deployment
 screenshots are pending.
+
+## AWS Deployment Evidence
+
+- [Container status](evidence/aws-container-status.txt)
+- [Health response](evidence/aws-health.json)
+- [Service logs](evidence/aws-logs.txt)
+
+![Expense Tracker running on AWS](evidence/aws-application.png)
